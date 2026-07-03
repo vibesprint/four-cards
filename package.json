@@ -1,0 +1,24 @@
+{
+  "name": "four-cards",
+  "version": "1.0.0",
+  "description": "This is a solution to the [Four card feature section challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/four-card-feature-section-weK1eFYK). Frontend Mentor challenges help you improve your coding skills by building realistic projects.",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass scss:styles",
+    "sass:watch": "sass scss:styles --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vibesprint/four-cards.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vibesprint/four-cards/issues"
+  },
+  "homepage": "https://github.com/vibesprint/four-cards#readme",
+  "devDependencies": {
+    "sass": "^1.101.0"
+  }
+}
