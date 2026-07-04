@@ -51,4 +51,39 @@ main > header > p {
   color: #4D4F62;
 }
 
+main > article {
+  display: flex;
+  gap: 2rem;
+}
+main > article .first-column, main > article .third-column {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 350px;
+}
+main > article .second-column {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 350px;
+}
+main > article .second-column .card {
+  max-height: 250px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+}
+.card .icon {
+  display: flex;
+  justify-content: flex-end;
+}
+.card .icon img {
+  width: 64px;
+  height: 64px;
+}
+
 /*# sourceMappingURL=styles.css.map */

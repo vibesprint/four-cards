@@ -49,4 +49,54 @@ main {
           color: colors.$grey-500;
         }
     }
+
+}
+
+
+// styling for the article section
+
+main {
+  > article {
+    display: flex;
+    gap: 2rem;
+
+    .first-column, .third-column {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      max-width: 350px;
+
+    }
+
+    .second-column {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      max-width: 350px;
+
+      .card {
+        max-height: 250px;
+      }
+    }
+
+
+  }
+}
+
+// stylings for a single card
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+
+  .icon {
+    display: flex;
+    justify-content: flex-end;
+    img {
+      width: 64px;
+      height: 64px;
+    }
+  }
+
 }
