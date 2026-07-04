@@ -1,0 +1,48 @@
+@use 'fonts';
+
+body, h1, p {
+    margin: 0px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 74px;
+    min-height: 100vh;
+
+
+    > header {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+        max-width: 540px;
+
+        > h1 {
+            display: flex;
+            flex-direction: column;
+            gap: 0px;
+            align-items: center;
+            justify-content: center;
+
+            > span {
+              &:first-child {
+                @include fonts.text-preset-2;
+              }
+
+              &:nth-child(2) {
+                @include fonts.text-preset-1;
+              }
+            }
+        }
+
+
+        > p {
+          @include fonts.text-preset-4;
+          text-align: center;
+        }
+    }
+}
