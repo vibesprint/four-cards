@@ -53,21 +53,29 @@ main > header > p {
 }
 
 main > article {
-  display: flex;
-  gap: 2rem;
-  flex-wrap: wrap;
-}
-main > article .first-column, main > article .third-column {
-  display: flex;
+  display: grid;
   justify-content: center;
-  align-items: center;
-  max-width: 350px;
-}
-main > article .second-column {
-  display: flex;
-  flex-direction: column;
+  align-content: center;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas: "supervisor-section team-builder-section calculator-section" "supervisor-section karma-section calculator-section";
   gap: 2rem;
-  max-width: 350px;
+}
+main > article .supervisor-section {
+  grid-area: supervisor-section;
+  align-self: center;
+  justify-self: center;
+}
+main > article .team-builder-section {
+  grid-area: team-builder-section;
+}
+main > article .karma-section {
+  grid-area: karma-section;
+}
+main > article .calculator-section {
+  grid-area: calculator-section;
+  align-self: center;
+  justify-self: center;
 }
 
 .card {
@@ -77,6 +85,7 @@ main > article .second-column {
   padding: 2rem;
   border-radius: 0.5rem;
   border-top: 0.25rem inset black;
+  max-width: 350px;
 }
 .card .icon {
   display: flex;
@@ -119,6 +128,31 @@ article .karma-section {
 }
 article .calculator-section {
   border-color: #549EF2;
+}
+
+@media (max-width: 768px) {
+  main article {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, 1fr);
+    grid-template-areas: "team-builder-section team-builder-section" "supervisor-section karma-section" "calculator-section calculator-section";
+  }
+  main article .supervisor-section {
+    grid-area: supervisor-section;
+  }
+  main article .team-builder-section {
+    grid-area: team-builder-section;
+    align-self: center;
+    justify-self: center;
+  }
+  main article .karma-section {
+    grid-area: karma-section;
+  }
+  main article .calculator-section {
+    grid-area: calculator-section;
+    align-self: center;
+    justify-self: center;
+  }
 }
 
 /*# sourceMappingURL=styles.css.map */

@@ -61,25 +61,36 @@ main {
 
 main {
   > article {
-    display: flex;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+    "supervisor-section team-builder-section calculator-section"
+    "supervisor-section karma-section calculator-section";
+
     gap: 2rem;
-    flex-wrap: wrap;
 
-    .first-column, .third-column {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      max-width: 350px;
-
+    .supervisor-section {
+      grid-area: supervisor-section;
+      align-self: center;
+      justify-self: center;
     }
 
-    .second-column {
-      display: flex;
-      flex-direction: column;
-      gap: 2rem;
-      max-width: 350px;
+    .team-builder-section {
+      grid-area: team-builder-section;
     }
 
+    .karma-section {
+      grid-area: karma-section;
+    }
+
+    .calculator-section {
+      grid-area: calculator-section;
+      align-self: center;
+      justify-self: center;
+    }
 
   }
 }
@@ -92,6 +103,7 @@ main {
   padding: 2rem;
   border-radius: 0.5rem;
   border-top: 0.25rem inset black;
+  max-width: 350px;
 
   .icon {
     display: flex;
@@ -138,4 +150,40 @@ article {
     border-color: colors.$blue;
   }
 
+}
+
+@media (max-width: 768px) {
+  main {
+    article {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: repeat(3, 1fr);
+
+      grid-template-areas:
+      "team-builder-section team-builder-section"
+      "supervisor-section karma-section"
+      "calculator-section calculator-section";
+
+      .supervisor-section {
+        grid-area: supervisor-section;
+      }
+
+      .team-builder-section {
+        grid-area: team-builder-section;
+        align-self: center;
+        justify-self: center;
+      }
+
+      .karma-section {
+        grid-area: karma-section;
+      }
+
+      .calculator-section {
+        grid-area: calculator-section;
+        align-self: center;
+        justify-self: center;
+      }
+
+    }
+  }
 }
