@@ -25,6 +25,7 @@ main {
         align-items: center;
         gap: 1rem;
         max-width: 540px;
+        text-align: center;
 
         > h1 {
             display: flex;
@@ -49,7 +50,6 @@ main {
 
         > p {
           @include fonts.text-preset-4;
-          text-align: center;
           color: colors.$grey-500;
         }
     }
@@ -63,6 +63,7 @@ main {
   > article {
     display: flex;
     gap: 2rem;
+    flex-wrap: wrap;
 
     .first-column, .third-column {
       display: flex;

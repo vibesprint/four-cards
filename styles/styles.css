@@ -18,6 +18,7 @@ main > header {
   align-items: center;
   gap: 1rem;
   max-width: 540px;
+  text-align: center;
 }
 main > header > h1 {
   display: flex;
@@ -48,13 +49,13 @@ main > header > p {
   font-size: calc(1rem - 1px);
   line-height: 140%;
   letter-spacing: 0px;
-  text-align: center;
   color: #4D4F62;
 }
 
 main > article {
   display: flex;
   gap: 2rem;
+  flex-wrap: wrap;
 }
 main > article .first-column, main > article .third-column {
   display: flex;
