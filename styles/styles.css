@@ -154,5 +154,12 @@ article .calculator-section {
     justify-self: center;
   }
 }
+@media (max-width: 576px) {
+  main article {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+}
 
 /*# sourceMappingURL=styles.css.map */
