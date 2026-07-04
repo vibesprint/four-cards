@@ -1,4 +1,5 @@
 @use 'fonts';
+@use 'colors';
 
 body, h1, p {
     margin: 0px;
@@ -31,10 +32,12 @@ main {
             > span {
               &:first-child {
                 @include fonts.text-preset-2;
+                color: colors.$grey-500;
               }
 
               &:nth-child(2) {
                 @include fonts.text-preset-1;
+                color: colors.$grey-500;
               }
             }
         }
@@ -43,6 +46,7 @@ main {
         > p {
           @include fonts.text-preset-4;
           text-align: center;
+          color: colors.$grey-500;
         }
     }
 }
